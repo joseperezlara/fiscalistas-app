@@ -1,0 +1,46 @@
+{
+  "name": "fiscalistas-backend",
+  "version": "1.0.0",
+  "description": "Backend para Fiscalistas.ai - Asistente Fiscal con IA",
+  "main": "dist/main.js",
+  "author": "José Pérez - Fiscalistas.ai",
+  "license": "MIT",
+  "scripts": {
+    "start": "node dist/main.js",
+    "dev": "nodemon --exec ts-node -r tsconfig-paths/register src/main.ts",
+    "build": "tsc",
+    "migrate": "ts-node src/migrations/run.ts",
+    "seed": "ts-node src/migrations/seed.ts"
+  },
+  "keywords": [
+    "fiscal",
+    "mexico",
+    "ai",
+    "chatbot"
+  ],
+  "dependencies": {
+    "@nestjs/common": "^11.1.16",
+    "@nestjs/core": "^11.1.16",
+    "@nestjs/jwt": "^11.0.2",
+    "@nestjs/passport": "^11.0.5",
+    "@nestjs/platform-express": "^11.1.16",
+    "@supabase/supabase-js": "^2.99.0",
+    "axios": "^1.13.6",
+    "bcrypt": "^6.0.0",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.15.1",
+    "dotenv": "^17.3.1",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/node": "^25.4.0",
+    "@types/passport-jwt": "^4.0.1",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3"
+  }
+}
