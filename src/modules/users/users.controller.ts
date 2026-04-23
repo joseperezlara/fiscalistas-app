@@ -6,6 +6,11 @@ import { UsersService } from './users.service';
 export class UsersController {
   constructor(private usersService: UsersService) {}
 
+  @Get('founding-spots')
+  async getFoundingSpots() {
+    return this.usersService.getFoundingSpotsRemaining();
+  }
+
   @Get('profile')
   @UseGuards(AuthGuard('jwt'))
   async getProfile(@Request() req) {
